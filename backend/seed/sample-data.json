@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "name": "Aarav Mehta",
+      "username": "aarav",
+      "email": "aarav@example.com",
+      "password": "password123",
+      "bio": "Frontend intern sharing product design notes."
+    },
+    {
+      "name": "Maya Rao",
+      "username": "maya",
+      "email": "maya@example.com",
+      "password": "password123",
+      "bio": "Backend learner, MongoDB fan, coffee-powered builder."
+    },
+    {
+      "name": "Neel Kapoor",
+      "username": "neel",
+      "email": "neel@example.com",
+      "password": "password123",
+      "bio": "Documenting my full-stack journey."
+    }
+  ],
+  "posts": [
+    {
+      "username": "aarav",
+      "content": "Just shipped a responsive profile page for ConnectSphere. Small polish details make a huge difference."
+    },
+    {
+      "username": "maya",
+      "content": "JWT auth, bcrypt hashing, protected routes, and clean controllers are now working together."
+    },
+    {
+      "username": "neel",
+      "content": "Today I learned that good database models make frontend work feel much calmer."
+    }
+  ]
+}
