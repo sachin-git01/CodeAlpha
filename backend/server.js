@@ -16,7 +16,6 @@ const commentRoutes = require('./routes/commentRoutes');
 const notificationRoutes = require('./routes/notificationRoutes');
 const storyRoutes = require('./routes/storyRoutes');
 const messageRoutes = require('./routes/messageRoutes');
-const reelRoutes = require('./routes/reelRoutes');
 
 const app = express();
 
@@ -70,7 +69,6 @@ app.use('/api/comments', commentRoutes);
 app.use('/api/notifications', notificationRoutes);
 app.use('/api/stories', storyRoutes);
 app.use('/api/messages', messageRoutes);
-app.use('/api/reels', reelRoutes);
 
 const frontendPath = path.join(__dirname, '..', 'frontend');
 app.use(express.static(frontendPath));

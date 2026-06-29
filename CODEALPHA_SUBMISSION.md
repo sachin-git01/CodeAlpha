@@ -16,8 +16,7 @@ Task Type: Full Stack Social Media Platform
 8. Open Explore and search users/posts.
 9. Open Chat and send messages.
 10. Open Notifications and verify alert badges.
-11. Open TimePass to view reels.
-12. Edit profile and upload profile/cover images.
+11. Edit profile and upload profile/cover images.
 
 ## Main Features To Mention
 
@@ -33,7 +32,6 @@ Task Type: Full Stack Social Media Platform
 - Chat
 - Notifications and unread badges
 - Image crop/adjust editor
-- TimePass reels
 - Saved posts
 - Search/explore
 - Light/dark mode

@@ -3,7 +3,6 @@ const nav = () => {
   const items = [
     ['feed.html', 'Home', 'News Feed'],
     ['explore.html', 'Explore', 'Find people'],
-    ['timepass.html', 'TimePass', 'Watch reels'],
     ['saved.html', 'Saved', 'Saved posts'],
     ['chat.html', 'Chat', 'Messages', 'chat'],
     ['notifications.html', 'Alerts', 'Notifications', 'alerts'],

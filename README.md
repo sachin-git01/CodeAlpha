@@ -18,7 +18,6 @@ ConnectSphere is a modern full-stack social media platform built for internship 
 - Sidebar badges for unread alerts and unread chat messages
 - Chat page with user list, unread counts, message send/read flow
 - Saved posts page
-- TimePass reels page using a free public video JSON source with backend fallback videos
 - Light/dark mode, skeleton loading, toast messages, glass panels, responsive layout
 - Secure middleware: Helmet, CORS, rate limiting, validation, centralized error handling
 
@@ -80,7 +79,6 @@ frontend/
   notifications.html   alerts
   saved.html           saved posts
   chat.html            messages
-  timepass.html        reels
   assets/css/          responsive UI styles
   assets/js/           API client, components, page controllers, image editor
 ```
@@ -192,12 +190,6 @@ GET  /api/messages/users
 GET  /api/messages/unread-count
 GET  /api/messages/:userId
 POST /api/messages/:userId
-```
-
-Reels:
-
-```text
-GET /api/reels
 ```
 
 ## Database Models

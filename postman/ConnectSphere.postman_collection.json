@@ -279,19 +279,6 @@
         ],
         "url": "{{baseUrl}}/api/stories"
       }
-    },
-    {
-      "name": "Reels - TimePass",
-      "request": {
-        "method": "GET",
-        "header": [
-          {
-            "key": "Authorization",
-            "value": "Bearer {{token}}"
-          }
-        ],
-        "url": "{{baseUrl}}/api/reels"
-      }
     }
   ]
 }

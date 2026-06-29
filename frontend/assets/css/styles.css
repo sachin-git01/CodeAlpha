@@ -1039,82 +1039,6 @@ label {
   padding: 1rem;
 }
 
-.timepass-shell {
-  width: min(760px, 100%);
-  margin: 0 auto;
-}
-
-.timepass-head {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  align-items: center;
-  border-radius: 8px;
-  margin-bottom: 1rem;
-  padding: 1rem;
-}
-
-.timepass-head h1,
-.timepass-head p {
-  margin: 0;
-}
-
-.timepass-head p:not(.eyebrow) {
-  color: var(--muted);
-}
-
-.reels-feed {
-  display: grid;
-  gap: 1rem;
-  scroll-snap-type: y proximity;
-}
-
-.reel-card {
-  position: relative;
-  min-height: min(78vh, 760px);
-  overflow: hidden;
-  border-radius: 8px;
-  scroll-snap-align: start;
-  background: #05070a;
-}
-
-.reel-card video {
-  width: 100%;
-  height: min(78vh, 760px);
-  display: block;
-  object-fit: cover;
-  background: #05070a;
-}
-
-.reel-overlay {
-  position: absolute;
-  inset: auto 0 0;
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 5rem 1rem 1rem;
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.76));
-  color: white;
-}
-
-.reel-overlay p,
-.reel-overlay small {
-  margin: 0.25rem 0 0;
-  color: rgba(255, 255, 255, 0.78);
-}
-
-.reel-actions {
-  display: grid;
-  gap: 0.5rem;
-}
-
-.reel-actions button {
-  background: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.26);
-  backdrop-filter: blur(12px);
-}
-
 .end {
   justify-content: flex-end;
 }
@@ -1233,15 +1157,6 @@ label {
   }
 
   .post-actions {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .timepass-head,
-  .reel-overlay {
-    display: grid;
-  }
-
-  .reel-actions {
     grid-template-columns: repeat(2, 1fr);
   }
 
